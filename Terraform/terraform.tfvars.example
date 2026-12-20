@@ -1,0 +1,9 @@
+aws_region           = "us-east-1"
+github_owner         = "your-github-username"
+github_owner_id      = "123456"
+github_repository    = "secure-cloud-portfolio"
+github_repository_id = "789012"
+
+# Leave empty to create the GitHub OIDC provider.
+# If the provider already exists in this AWS account, paste its ARN here.
+github_oidc_provider_arn = ""
